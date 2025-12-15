@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: genius-meera-4c0349699f-srv
+spec:
+  selector:
+    app: genius-meera-4c0349699f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
